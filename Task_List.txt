@@ -1,0 +1,10 @@
+1) Show me a list of customers from "Hlavní město Praha"
+
+2) Create a data report of Orders from Praha in a following format: 
+Order ID, Manufacturer, Item Name, Customer First Name, Customer Last Name, Address District, Address Region, Price in CZK
+
+which contains orders with a price of 10000 CZK or less
+
+3) Show me a list of orders where customer's address does NOT contain the following string: "U "
+
+4) Create a data report containing the number of orders per address_region
